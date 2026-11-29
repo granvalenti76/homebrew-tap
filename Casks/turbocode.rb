@@ -1,8 +1,8 @@
 cask "turbocode" do
-  version "0.67"
-  sha256 "e4b61c2a75aeefe7e0bc4aaf707b52e93f49c2e02b0a2c557c674ec26cdee17b"
+  version "0.67.1"
+  sha256 "76c82535d98eae3e98bfd7bf918d3be44e6d32da203fa52b999cad0f322b974c"
 
-  url "https://github.com/granvalenti76/TurboCode/releases/download/v#{version}/TurboCode-#{version}.zip"
+  url "https://github.com/granvalenti76/TurboCode/releases/download/v#{version.major_minor}/TurboCode-#{version}.zip"
   name "TurboCode"
   desc "Native macOS agent harness for Swift and Xcode"
   homepage "https://github.com/granvalenti76/TurboCode"
